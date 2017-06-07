@@ -1,5 +1,5 @@
 ![Emissary](https://40.media.tumblr.com/85fc2f3596db975796d77740cecaef6f/tumblr_o440us5LHF1rqkbduo1_250.png)
-![Emissary](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiry-Tr56rUAhWHhlQKHecnBpYQjRwIBw&url=http%3A%2F%2Fwww.dreamworks.com%2Fkungfupanda%2Fau%2Fplay&psig=AFQjCNGJf-hUmral8QIGzTfbzzkolB8Syw&ust=1496893190810722)
+![Emissary](http://www.dreamworks.com/kungfupanda/au/images/uploads/games/_400/whichcharacter.jpg)
 ---
 
 [Emissary](http://emissary-pseudopandas-dev.herokuapp.com/) is a web application designed to streamline the visitor check-in process for small businesses.
