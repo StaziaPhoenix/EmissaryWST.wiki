@@ -33,7 +33,7 @@ JavaScript library used for real-time applications and provides communication be
 
 **Selenium/Selenium Builder/Sauce Labs**
 
-Selenium is a testing framework that allows test scripts to be made through recording actions.  These scripts are made by using [Selenium Builder](http://seleniumbuilder.github.io/se-builder/) on Firefox in conjunction with [Sauce Labs](https://saucelabs.com).  Please refer to [[Deployment|07) Deployment]] for details regarding using Selenium.
+Selenium is a testing framework that allows test scripts to be made through recording actions.  These scripts are made by using [Selenium Builder](http://seleniumbuilder.github.io/se-builder/) on Firefox in conjunction with [Sauce Labs](https://saucelabs.com).
 
 **Istanbul**
 
