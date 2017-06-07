@@ -10,7 +10,7 @@
 
 Technologies
 ---
-##**Node.js**
+#**Node.js**#
 Used as a cross-platform runtime environment for the web application.  It is a JavaScript based framework that is used to develop I/O web applications. It allows you to preview a local copy of the web application as you make changes.
 
 #**MongoDB**
