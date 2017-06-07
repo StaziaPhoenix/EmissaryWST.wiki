@@ -28,7 +28,7 @@ JavaScript library used for real-time applications and provides communication be
 ####**Selenium/Selenium Builder/Sauce Labs**  
 Selenium is a testing framework that allows test scripts to be made through recording actions.  These scripts are made by using [Selenium Builder](http://seleniumbuilder.github.io/se-builder/) on Firefox in conjunction with [Sauce Labs](https://saucelabs.com).  Please refer to [[Deployment|07) Deployment]] for details regarding using Selenium.
 
-####**Istanbul**  
+####**Instanbul**  
 Istanbul is a Javascript code coverage tool to track statement, branch, and function coverage.
 >![Istanbul Screenshot](https://36.media.tumblr.com/808591568b6ab7adae079f4f94af9976/tumblr_o47f5yO97F1u5w5b9o3_r1_500.png)
 
