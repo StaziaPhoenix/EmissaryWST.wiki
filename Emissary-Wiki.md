@@ -35,9 +35,12 @@ JavaScript library used for real-time applications and provides communication be
 
 Selenium is a testing framework that allows test scripts to be made through recording actions.  These scripts are made by using [Selenium Builder](http://seleniumbuilder.github.io/se-builder/) on Firefox in conjunction with [Sauce Labs](https://saucelabs.com).
 
-**Istanbul**
+**JSDoc Documentation**
+JSDoc 3 is an API documentation generator for JavaScript, similar to Javadoc or phpDocumentor. You add documentation comments directly to your source code, right alongside the code itself. The JSDoc tool will scan your source code and generate an HTML documentation website for you.
 
-Istanbul is a Javascript code coverage tool to track statement, branch, and function coverage.
+**Travis Continuous Integration**
+From Wikipedia:
+Travis CI is a hosted, distributed continuous integration service used to build and test projects hosted at GitHub. Travis CI automatically detects when a commit has been made and pushed to a GitHub repository that is using Travis CI, and each time this happens, it will try to build the project and run tests.
 
 **NPM**
 
