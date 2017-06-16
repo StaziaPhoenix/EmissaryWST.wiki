@@ -62,4 +62,4 @@ Optional Slack integration found in settings.  Please refer to the Slack Integra
 
 ----
 
-**Emissary © PseudoPandas 2017**
+**PandaPointment © PseudoPandas 2017**
