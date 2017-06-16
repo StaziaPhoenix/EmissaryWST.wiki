@@ -1,7 +1,7 @@
 ![PseudoPointment](http://www.dreamworks.com/kungfupanda/au/images/uploads/games/_400/whichcharacter.jpg)
 ---
 
-[Emissary](http://emissary-pseudopandas-dev.herokuapp.com/) is a web application designed to streamline the visitor check-in process for small businesses.
+[PseudoPandas](http://emissary-pseudopandas-dev.herokuapp.com/) is a web application designed to streamline the visitor check-in process for small businesses.
 
 **The web application was developed and tested with end-to-end testing.**
 
